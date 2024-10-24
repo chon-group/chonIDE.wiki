@@ -12,24 +12,24 @@ Souza de Jesus, V., Mori Lazarin, N., Pantoja, C.E., Vaz Alves, G., Ramos Alves 
 
 ```
 @InProceedings{chonIDE,
-author="Souza de Jesus, Vinicius
-and Mori Lazarin, Nilson
-and Pantoja, Carlos Eduardo
-and Vaz Alves, Gleifer
-and Ramos Alves de Lima, Gabriel
-and Viterbo, Jose",
-editor="Mathieu, Philippe
-and Dignum, Frank
-and Novais, Paulo
-and De la Prieta, Fernando",
-title="An IDE to Support the Development of Embedded Multi-Agent Systems",
-booktitle="Advances in Practical Applications of Agents, Multi-Agent Systems, and Cognitive Mimetics. The PAAMS Collection",
-year="2023",
-publisher="Springer Nature Switzerland",
-address="Cham",
-pages="346--358",
-doi="10.1007/978-3-031-37616-0_29",
-isbn="978-3-031-37616-0"
+    author="Souza de Jesus, Vinicius
+    and Mori Lazarin, Nilson
+    and Pantoja, Carlos Eduardo
+    and Vaz Alves, Gleifer
+    and Ramos Alves de Lima, Gabriel
+    and Viterbo, Jose",
+    editor="Mathieu, Philippe
+    and Dignum, Frank
+    and Novais, Paulo
+    and De la Prieta, Fernando",
+    title="An IDE to Support the Development of Embedded Multi-Agent Systems",
+    booktitle="Advances in Practical Applications of Agents, Multi-Agent Systems, and Cognitive Mimetics. The PAAMS Collection",
+    year="2023",
+    publisher="Springer Nature Switzerland",
+    address="Cham",
+    pages="346--358",
+    doi="10.1007/978-3-031-37616-0_29",
+    isbn="978-3-031-37616-0"
 }
 
 
