@@ -49,19 +49,22 @@
 
 |||
 |--------------------|----------------------------|
-|Access the [chonIDE Virtual Machine download page](https://chonide.sf.net)|Proceed with the import and start...|
+|2.1 Access the [chonIDE Virtual Machine download page](https://chonide.sf.net)|2.2 Proceed with the import and start...|
 |![](.imgs/windows-print/importing01.png)|![](.imgs/windows-print/importing02.png)|
 |![](.imgs/windows-print/importing03.png)|![](.imgs/windows-print/importing04.png)|
 |![](.imgs/windows-print/importing05.png)|![](.imgs/windows-print/importing06.png)|
 |![](.imgs/windows-print/importing07.png)|![](.imgs/windows-print/importing08.png)|
 
+## 3. Updating the Virtual Machine
+|![](.imgs/update.png)|On the first run the VM, execute the update. On the home screen you will find an update icon. Click on the icon and choose the option to run in a terminal.|
+|--------------------|----------------------------|
+|||
 
-
-## 3. Executing the chonIDE
+## . Executing the chonIDE
 After installation the chonIDE is available in your system.
 
 ![](.imgs/chonIDE-on-Debian-12-LXDE.png)
 
-## 4. Executing a project
+## . Executing a project
 Now, go to the [Examples page](Examples)
  
